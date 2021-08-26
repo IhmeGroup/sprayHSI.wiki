@@ -24,7 +24,7 @@ For user-defined initial conditions, specify the following:
 >`T_d = DOUBLE`: [K] constant initial value of T_d. If no spray is initially desired, use a value less than the saturation temperature of the liquid fuel.
 
 # Restart from File
-Simply include the following lines, with no other instructions specified for the initial conditions. File outputs from the simulations can be used as restart files (both gas and solid files are needed if `conjugate = true`). Interpolation is supported so long as domain lengths remain unchanged.
+Simply include the following lines, with no other instructions specified for the initial conditions. File outputs from the simulations can be used as restart files. Both gas and solid files are needed in the same directory if `conjugate = true`, but only the gas phase file should be specified here; the solid phase file is found in the same directory based on the output file naming convention. Interpolation is supported so long as domain lengths remain unchanged.
 
 ```
 [ICs]
