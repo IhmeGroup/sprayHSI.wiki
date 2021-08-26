@@ -6,6 +6,9 @@ These are listed in the order in which they should be installed.
 ## `C++-11` compiler
 This can be either Intel or GNU, but make sure to use the exact same compiler for installation of all dependencies and the source code. Otherwise, compile-time and run-time errors may occur.
 
+## `openMP`
+This code uses vectorized operations. Newer versions of Clang and GCC have openMP capabilities by default.
+
 ## `CMake` v3.9 or higher
 This can be found [here](https://cmake.org/files/v3.15/cmake-3.15.4-Linux-x86_64.tar.gz). Installation instructions are contained in the compressed directory.
 
