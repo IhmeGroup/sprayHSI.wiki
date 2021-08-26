@@ -25,5 +25,7 @@ For user-defined initial conditions, specify the following:
 
 # Restart from File
 Simply include the following lines, with no other instructions specified for the initial conditions. File outputs from the simulations can be used as restart files (both gas and solid files are needed if `conjugate = true`). Interpolation is supported so long as domain lengths remain unchanged.
+
 `[ICs]`
+
 `restart = /path/to/file.dat`
