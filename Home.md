@@ -9,5 +9,5 @@ Welcome to the 1D-HSI wiki! These pages will explain how to install the code, wi
 * [[Boundary Conditions]]
 * [[Initial Conditions]]
 * [[Example Input Files]]
-* [[Example Job Script]]
+* [[Running Simulations]]
 * [[Example Output File]]
