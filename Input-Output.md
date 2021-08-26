@@ -4,6 +4,6 @@
 # File outputs
 `output_interval = INT`: Output to command-line and to file every `output_interval` outer time steps (`dt`).
 
-`output_path = STRING`: Output path for file outputs.
+`output_path = STRING`: Output path for file outputs. Fluid-phase output files will have the name `NAME_iter_ITER.dat` and solid-phase output files `NAME_solid_iter_ITER.dat`, where `NAME` is the name of the input file, e.g. `input.in`, and `ITER` is the iteration number of the solution output.
 
 `output_species = [STRING1,...]`: List of chemical species to be outputted to command-line. Note that all species are always outputted to file, in order to allow for restart from file capability.
