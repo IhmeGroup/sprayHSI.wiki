@@ -11,7 +11,7 @@
 
 `reacting = BOOL`: whether or not chemical source terms are included in the species and temperature equations 
 
-`fuel = STRING`: the fuel species and their mole fractions for computing the Bilger mixture fraction, e.g. `"SPECIES1:FRAC1,SPECIES2,FRAC2"`
+`fuel = STRING`: the fuel species and their mole fractions for computing the Bilger mixture fraction, e.g. `"SPECIES1:MOLEFRAC1,SPECIES2,MOLEFRAC2"`
 
 `oxidizer = STRING`: the oxidizer species and their mole fractions for computing the Bilger mixture fraction, same format as for fuel
 
