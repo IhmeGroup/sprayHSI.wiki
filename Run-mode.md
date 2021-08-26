@@ -6,4 +6,4 @@ The simulation with proceed until the ignition condition is met (checking every 
 
 `ignition_condition = STRING`: the condition used to determine if ignition has been achieved. Currently, only `"T_max"` is supported.
 
-`T_max = DOUBLE`: for `ignition_condition = "T_max"`, the temperature defined as the ignition criterion.
+`T_max = DOUBLE`: [K] for `ignition_condition = "T_max"`, the temperature defined as the ignition criterion.
