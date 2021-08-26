@@ -5,7 +5,7 @@ Welcome to the 1D-HSI wiki! These pages will explain how to install the code, wi
 * [[Input-Output]]
 * [[Physics]]
 * [[Numerics]]
-* [[Mesh (Space/Time)]]
+* [[Mesh (Space-Time)]]
 * [[Boundary Conditions]]
 * [[Initial Conditions]]
 * [[Example Input Files]]
