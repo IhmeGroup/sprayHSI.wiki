@@ -11,13 +11,13 @@
 ### `[Mesh.Space.Fluid]`
 The gas and spray phases use the same mesh, hence 'fluid'.
 
-`N = INT`: number of finite-difference grid points
+`N = INT`: number of finite-difference grid points in fluid domain
 
 `L = DOUBLE`: [m] length of fluid domain
 
-`spacing = STRING`: type of grid spacing. Supported types are `"constant"`, resulting in constant grid spacing, and `"geometric"`, resulting in geometric spacing clustered at the wall.
+`spacing = STRING`: type of grid spacing. Supported types are `"constant"`, resulting in constant grid spacing, and `"geometric"`, resulting in geometric spacing clustered at the fluid-solid interface.
 
-`wall_spacing = DOUBLE`: [m] if `spacing = "geometric"` is specified, specifies the spacing of the first grid point off of the wall.
+`wall_spacing = DOUBLE`: [m] if `spacing = "geometric"` is specified, specifies the spacing of the first grid point away from the fluid-solid interface.
 
 ### `[Mesh.Space.Solid]`
 Specified identically as in the fluid phase.
