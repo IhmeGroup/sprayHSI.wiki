@@ -23,3 +23,12 @@
 `spray_gas_slip = BOOL`: whether spray-gas slip is included. Currently, only `false` is supported.
 
 `properties = STRING`: how to evaluate liquid properties. Currently, only `"fit"` is supported, which uses algebraic fits to NIST data.
+
+## `[Physics.Solid]`
+`conjugate = BOOL`: whether or not to include 1D heat transfer in solid phase
+
+`thermal_conductivity = DOUBLE`: thermal conductivity of the solid
+
+`density = DOUBLE`: density of the solid
+
+`heat_capacity = DOUBLE`: heat capacity of the solid
