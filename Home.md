@@ -10,4 +10,4 @@ Welcome to the 1D-HSI wiki! These pages will explain how to install the code, wi
 * [[Initial Conditions]]
 * [[Example Input Files]]
 * [[Running Simulations]]
-* [[Example Output File]]
+* [[Example Output Files]]
