@@ -1,7 +1,7 @@
 Welcome to the 1D-HSI wiki!
 
 * [[Installation]]
-* [[Input/Output]]
+* [[Input & Output]]
 * [[Physical Models]]
 * [[Numerics]]
 * [[Mesh (Space/Time)]]
