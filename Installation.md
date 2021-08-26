@@ -59,3 +59,8 @@ make -j4
 ```
 export PATH=/path/to/HSI_solver/build:$PATH
 ```
+
+7. For OSX, add Sundials to the DYLD environment variable
+```
+export DYLD_LIBRARY_PATH=/path/to/sundials-2.7.0/build/lib 
+```
