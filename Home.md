@@ -1,6 +1,7 @@
 Welcome to the 1D-HSI wiki!
 
 * [[Installation]]
+* [[Run mode]]
 * [[Input-Output]]
 * [[Physics]]
 * [[Numerics]]
