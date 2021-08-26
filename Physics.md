@@ -1,6 +1,6 @@
 # `[Physics]`
 
-`p = DOUBLE`: system pressure
+`p = DOUBLE`: [Pa] system pressure
 
 ## `[Physics.Gas]`
 `mech_file = STRING`: path to the chemical mechanism, in Cantera ctml format (.xml). If IhmeGroup's Cantera is linked, this can be a reduced mechanism with QSS species specified in IhmeGroup Cantera format.
@@ -27,8 +27,8 @@
 ## `[Physics.Solid]`
 `conjugate = BOOL`: whether or not to include 1D heat transfer in solid phase
 
-`thermal_conductivity = DOUBLE`: thermal conductivity of the solid
+`thermal_conductivity = DOUBLE`: [W/m.K] thermal conductivity of the solid
 
-`density = DOUBLE`: density of the solid
+`density = DOUBLE`: [kg/m3] density of the solid
 
-`heat_capacity = DOUBLE`: heat capacity of the solid
+`heat_capacity = DOUBLE`: [J/kg.K] heat capacity of the solid
