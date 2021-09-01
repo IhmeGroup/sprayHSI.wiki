@@ -1,4 +1,4 @@
-These installation instructions are for Linux systems assuming no sudo privileges. They have also been used without modification on OSX. If sudo privileges are available, users should first see if they can `apt get` or `brew install` the specified dependency versions. For Windows users, a Linux emulator or sublayer such as the Windows Subsystem for Linux (WSL) should be used for compilation and installation.
+These installation instructions are for Linux systems assuming no sudo privileges. They have also been used without modification on OSX. If sudo privileges are available, users should first see if they can `apt get` or `brew install` the specified dependency versions. For Windows users, a Linux virtual machine or sublayer such as the Windows Subsystem for Linux (WSL2) should be used for compilation and installation.
 
 # Dependencies
 These are listed in the order in which they should be installed.
